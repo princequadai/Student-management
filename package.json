@@ -1,0 +1,27 @@
+{
+  "name": "student-management-system",
+  "version": "1.0.0",
+  "description": "Backend API for Student Management System with JWT authentication, bcrypt password hashing, and role-based access control",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node --no-warnings src/server.js",
+    "dev": "node --watch --no-warnings src/server.js",
+    "test": "node --no-warnings --test tests/**/*.test.js"
+  },
+  "keywords": [
+    "student-management",
+    "express",
+    "jwt",
+    "bcrypt",
+    "rbac",
+    "rest-api"
+  ],
+  "license": "ISC",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3"
+  }
+}
