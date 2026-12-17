@@ -3,6 +3,9 @@
   "version": "1.0.0",
   "description": "Backend API for Student Management System with JWT authentication, bcrypt password hashing, and role-based access control",
   "main": "src/server.js",
+  "engines": {
+    "node": ">=22.18.0"
+  },
   "scripts": {
     "start": "node --no-warnings src/server.js",
     "dev": "node --watch --no-warnings src/server.js",
